@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://newlife0214509-ome.github.io/cheonan-asan-iphone-repair-guide/sitemap.xml
